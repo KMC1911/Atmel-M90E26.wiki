@@ -8,7 +8,7 @@
 
 - [Introduce 介紹](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
 - [Interface 介面](https://github.com/KMC1911/Atmel-M90E26/wiki/Interface)
-- [REGISTER 暫存器](https://github.com/KMC1911/Atmel-M90E26/wiki/Register)
+- [Register 暫存器](https://github.com/KMC1911/Atmel-M90E26/wiki/Register)
   - [Software Reset](https://github.com/KMC1911/Atmel-M90E26/wiki/Register)
   - [Measurement_Calibration](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement_Calibration)
   - [Measurement](https://github.com/KMC1911/Atmel-M90E26/wiki/Measurement)
