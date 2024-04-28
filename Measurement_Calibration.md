@@ -53,23 +53,26 @@
         <td>15-0</td><td>IgainL[15:0]</td><td>L線電流有效值增益。 </td>
     </tr>
 </table>
+
 程式碼
+
 ---
+
 ```
 // 16進制轉10進制
 int combineBytes(int bytes, ...)
 {
-    va_list args;
-    va_start(args, bytes);
-    int result = 0;
-    for (int i = 0; i < bytes; i++)
-    {
-        int byte = va_arg(args, int);
-        result = (result * 256) + byte;
-    }
+va_list args;
+va_start(args, bytes);
+int result = 0;
+or (int i = 0; i < bytes; i++)
+{
+    int byte = va_arg(args, int);
+    result = (result * 256) + byte;
+}
 
-    va_end(args);
-    return result;
+va_end(args);
+return result;
 
 }
 
@@ -118,6 +121,8 @@ char route[] = "/dev/spidev0.0";
     printf("current : %.2f A\n\r", data3);
 
 }
+
+```
 
 ```
 
