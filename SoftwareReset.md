@@ -1,5 +1,17 @@
-|                                          地址                                          |                 |                                                                                       |
-| :------------------------------------------------------------------------------------: | --------------- | ------------------------------------------------------------------------------------- |
-| ![read-mode](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/read-mode.PNG) |
-|                                          bit                                           | Name            | Description                                                                           |
-|                                         15 - 0                                         | SoftReset[15:0] | Software reset register. The M90E26 resets if only 789AH is written to this register. |
+<table>
+    <tr>
+        <th colspan ="3">班级</th>
+    </tr>
+    <tr>
+        <td colspan="3">1班</td>
+    </tr>
+    <tr>
+        <td>Bit</td><td>Name</td><td>Discription</td>
+    </tr>
+    <tr>
+        <td>15-0</td><td>SoftReset[15:0]</td><td>Software reset register. The M90E26 resets if only 789AH is written to this register. </td>
+    </tr>
+</table>
+
+
+
