@@ -11,7 +11,7 @@
         <td>Bit</td><td>Name</td><td>Description</td>
     </tr>
     <tr>
-        <td>15-0</td><td>AdjStart[15:0]</td><td>測量校準啟動指令
+        <td>15-0</td><td>AdjStart[15:0]</td><td>測量校準啟動指令<br>
 6886H：上電值。無測量。<br>
 5678H：測量校準啟動指令。將5678H寫入此寄存器後，寄存器31H-3AH恢復到上電值。M90E26開始進行測量，無論診斷的正確性如何。AdjErr[1:0]位元（SysStatus，01H）未設置，IRQ引腳不報告任何中斷。<br>
 8765H：檢查31H-3AH寄存器的正確性。如果正確，進行正常測量。如果不正確，禁用測量功能，設置AdjErr[1:0]位元（SysStatus，01H），並且IRQ引腳報告中斷。<br>
@@ -72,9 +72,9 @@ int combineBytes(int bytes, ...)
 
 }
 
-void spi_meter_read_energy()
+void spi*meter_read_energy()
 {
-int speed = 1 _ 1000 _ 1000;
+int speed = 1 * 1000 \_ 1000;
 int len = 3;
 int read_len = 2;
 char route[] = "/dev/spidev0.0";
