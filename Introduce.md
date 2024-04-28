@@ -6,7 +6,7 @@ Application 應用
 Description 描述
 ---
 #### M90E26是一款高性能的寬頻範圍能源計量芯片。ADC和DSP技術確保了芯片在電網和環境條件變化下的長期穩定性。
-方塊圖
+Block Diagram方塊圖
 ---
 ![m90e26-block-diragram](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/BLOCK-DIAGRAM.PNG)  
 
