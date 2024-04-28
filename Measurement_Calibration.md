@@ -1,3 +1,59 @@
+## Measurement Calibration Start Command
+
+<table>
+    <tr >
+        <th colspan ="3" >Address: 30H / Type: Read or Write / Default Value: 6886H</th>
+    </tr>
+    <tr>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/SoftwareReset.PNG" /></td>
+    </tr>
+    <tr>
+        <td>Bit</td><td>Name</td><td>Description</td>
+    </tr>
+    <tr>
+        <td>15-0</td><td>AdjStart[15:0]</td><td>測量校準啟動指令
+6886H：上電值。無測量。<br>
+5678H：測量校準啟動指令。將5678H寫入此寄存器後，寄存器31H-3AH恢復到上電值。M90E26開始進行測量，無論診斷的正確性如何。AdjErr[1:0]位元（SysStatus，01H）未設置，IRQ引腳不報告任何中斷。<br>
+8765H：檢查31H-3AH寄存器的正確性。如果正確，進行正常測量。如果不正確，禁用測量功能，設置AdjErr[1:0]位元（SysStatus，01H），並且IRQ引腳報告中斷。<br>
+其他：無測量。設置AdjErr[1:0]位元（SysStatus，01H），並且IRQ引腳報告中斷。 </td>
+    </tr>
+</table>
+
+## Software Reset 軟體重置
+
+<table>
+    <tr >
+        <th colspan ="3" >Address: 00H / Type: Write / Default Value: 0000H</th>
+    </tr>
+    <tr>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/SoftwareReset.PNG" /></td>
+    </tr>
+    <tr>
+        <td>Bit</td><td>Name</td><td>Description</td>
+    </tr>
+    <tr>
+        <td>15-0</td><td>SoftReset[15:0]</td><td>只有將789AH寫入該寄存器時，M90E26才會重置。 </td>
+    </tr>
+</table>
+
+## Software Reset 軟體重置
+
+<table>
+    <tr >
+        <th colspan ="3" >Address: 00H / Type: Write / Default Value: 0000H</th>
+    </tr>
+    <tr>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/SoftwareReset.PNG" /></td>
+    </tr>
+    <tr>
+        <td>Bit</td><td>Name</td><td>Description</td>
+    </tr>
+    <tr>
+        <td>15-0</td><td>SoftReset[15:0]</td><td>只有將789AH寫入該寄存器時，M90E26才會重置。 </td>
+    </tr>
+</table>
+程式碼
+---
 ```
 // 16進制轉10進制
 int combineBytes(int bytes, ...)
@@ -13,14 +69,15 @@ int combineBytes(int bytes, ...)
 
     va_end(args);
     return result;
+
 }
 
 void spi_meter_read_energy()
 {
-    int speed = 1 * 1000 * 1000;
-    int len = 3;
-    int read_len = 2;
-    char route[] = "/dev/spidev0.0";
+int speed = 1 _ 1000 _ 1000;
+int len = 3;
+int read_len = 2;
+char route[] = "/dev/spidev0.0";
 
     uint8_t *ret;
     uint8_t write_AdjStart[len] = {0x30, 0x87, 0x65};
@@ -58,5 +115,9 @@ void spi_meter_read_energy()
     double data3 = (double)data2;
     data3 = data3 / 1000;
     printf("current : %.2f A\n\r", data3);
+
 }
+
+```
+
 ```
