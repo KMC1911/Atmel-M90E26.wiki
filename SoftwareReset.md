@@ -1,6 +1,6 @@
 <table>
-    <tr>
-        <th colspan ="3" style="text-align: right;">Address: 00H<br> Type: Write<br>
+    <tr >
+        <th colspan ="3" >Address: 00H<br> Type: Write<br>
 Default Value: 0000H<br></th>
     </tr>
     <tr>
