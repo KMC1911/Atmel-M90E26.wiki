@@ -124,6 +124,3 @@ char route[] = "/dev/spidev0.0";
 
 ```
 
-```
-
-```
