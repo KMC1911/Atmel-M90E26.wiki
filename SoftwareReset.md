@@ -3,7 +3,7 @@
         <th colspan ="3" >Address: 00H<br> Type: Write<br>Default Value: 0000H<br></th>
     </tr>
     <tr>
-        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/read-mode.PNG" /></td>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/SoftwareReset.PNG" /></td>
     </tr>
     <tr>
         <td>Bit</td><td>Name</td><td>Description</td>
