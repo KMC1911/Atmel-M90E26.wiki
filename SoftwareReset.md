@@ -9,9 +9,9 @@ M90E26 具有內建帶有滯後特性的芯片供電監控電路。 M90E26 只�
 ## Power-on Reset 上電重置
 
 上電重置時序圖
-![m90e26-block-diragram](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/poweron-reset-1.PNG)
+![poweron-reset-1](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/poweron_reset-1.PNG)
 上電重置規格
-![m90e26-block-diragram](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/poweron-reset-2.PNG)
+![poweron-reset-2](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/poweron_reset-2.PNG)
 
 ## Software Reset 軟體重置
 
