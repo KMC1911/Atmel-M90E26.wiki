@@ -1,8 +1,8 @@
 # Home  
   * [Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
 # MPU
-  * [Introduce](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
-  * [Interface](https://github.com/KMC1911/Atmel-M90E26/wiki/Interface)
+  * [Introduce 介紹](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
+  * [Interface 介面](https://github.com/KMC1911/Atmel-M90E26/wiki/Interface)
     * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
