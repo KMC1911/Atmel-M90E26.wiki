@@ -4,7 +4,7 @@
 Default Value: 0000H<br></th>
     </tr>
     <tr>
-        <td colspan="3">1班</td>
+        <td colspan="3">![softwareReset](https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/SoftwareReset.PNG)</td>
     </tr>
     <tr>
         <td>Bit</td><td>Name</td><td>Description</td>
