@@ -1,4 +1,5 @@
 ```
+// 16進制轉10進制
 int combineBytes(int bytes, ...)
 {
     va_list args;
@@ -33,8 +34,7 @@ void spi_meter_read_energy()
     uint8_t write_Igain[len] = {0x32, 0x57, 0x22};
     uint8_t Igain_res[1] = {0xB2};
 
-    // turn 20H&30H into 8765mode
-
+    // turn 30H into 8765mode
     spi_recive(route, speed, write_AdjStart, len, 0);
     ret = spi_recive(route, speed, AdjStart_res, 1, read_len);
     printf("AdjStart_res[0] : 0x%2x\n\r", ret[0]);
@@ -58,5 +58,5 @@ void spi_meter_read_energy()
     double data3 = (double)data2;
     data3 = data3 / 1000;
     printf("current : %.2f A\n\r", data3);
-    }
+}
 ```
