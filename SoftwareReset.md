@@ -4,7 +4,7 @@
 Default Value: 0000H<br></th>
     </tr>
     <tr>
-        <td colspan="3">![softwareReset](https://github.com/KMC1911/Atmel-M90E26/tree/main/Pictures/SoftwareReset.PNG)</td>
+        <td colspan="3">123</td>
 
     </tr>
     <tr>
