@@ -19,11 +19,11 @@
     </tr>
 </table>
 
-## Software Reset 軟體重置
+## Voltage rms Gain
 
 <table>
     <tr >
-        <th colspan ="3" >Address: 00H / Type: Write / Default Value: 0000H</th>
+        <th colspan ="3" >Address: 31H / Type: Read or Write / Default Value: 6720H</th>
     </tr>
     <tr>
         <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/Ugain.PNG" /></td>
@@ -32,15 +32,16 @@
         <td>Bit</td><td>Name</td><td>Description</td>
     </tr>
     <tr>
-        <td>15-0</td><td>SoftReset[15:0]</td><td>只有將789AH寫入該寄存器時，M90E26才會重置。 </td>
+        <td>15-0</td><td>Ugain[15:0]</td><td>電壓有效值增益。
+注意：Ugain15位元應該只能是'0'。 </td>
     </tr>
 </table>
 
-## Software Reset 軟體重置
+## L Line Current rms Gain
 
 <table>
     <tr >
-        <th colspan ="3" >Address: 00H / Type: Write / Default Value: 0000H</th>
+        <th colspan ="3" >Address: 32H / Type: Read or Write / Default Value:  7A13H</th>
     </tr>
     <tr>
         <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/IgainL.PNG" /></td>
@@ -49,7 +50,7 @@
         <td>Bit</td><td>Name</td><td>Description</td>
     </tr>
     <tr>
-        <td>15-0</td><td>SoftReset[15:0]</td><td>只有將789AH寫入該寄存器時，M90E26才會重置。 </td>
+        <td>15-0</td><td>IgainL[15:0]</td><td>L線電流有效值增益。 </td>
     </tr>
 </table>
 程式碼
