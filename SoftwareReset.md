@@ -9,7 +9,7 @@
         <td>Bit</td><td>Name</td><td>Description</td>
     </tr>
     <tr>
-        <td>15-0</td><td>SoftReset[15:0]</td><td>Software reset register. The M90E26 resets if only 789AH is written to this register. </td>
+        <td>15-0</td><td>SoftReset[15:0]</td><td>只有將789AH寫入該寄存器時，M90E26才會重置。 </td>
     </tr>
 </table>
 
