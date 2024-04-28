@@ -1,6 +1,6 @@
 # Home
 
-- [Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
+- [Overview 總攬](https://github.com/KMC1911/LearningNotes/wiki/Home)
 
 # Atmel-M90E26
 
