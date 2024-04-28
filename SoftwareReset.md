@@ -1,11 +1,9 @@
 <table>
     <tr >
-        <th colspan ="3" >Address: 00H<br> Type: Write<br>
-Default Value: 0000H<br></th>
+        <th colspan ="3" >Address: 00H<br> Type: Write<br>Default Value: 0000H<br></th>
     </tr>
     <tr>
         <td colspan="3">123</td>
-
     </tr>
     <tr>
         <td>Bit</td><td>Name</td><td>Description</td>
