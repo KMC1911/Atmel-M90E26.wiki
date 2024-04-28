@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/KMC1911/LearningNotes/wiki/Home)
 
-# MPU
+# Atmel-M90E26
 
 - [Introduce 介紹](https://github.com/KMC1911/Atmel-M90E26/wiki/Introduce)
 - [Interface 介面](https://github.com/KMC1911/Atmel-M90E26/wiki/Interface)
