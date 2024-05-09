@@ -22,7 +22,7 @@
         <th colspan ="3" >Address: 30H / Type: Read or Write / Default Value: 6886H</th>
     </tr>
     <tr>
-        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/AdjStart.PNG" /></td>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/Urms.PNG" /></td>
     </tr>
     <tr>
         <td>Bit</td><td>Name</td><td>Description</td>
