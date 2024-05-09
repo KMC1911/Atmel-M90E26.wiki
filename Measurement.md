@@ -5,7 +5,7 @@
         <th colspan ="3" >Address: 48H / Type: Read / Default Value: 0000H</th>
     </tr>
     <tr>
-        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/lrms.PNG" /></td>
+        <td colspan="3"><img src="https://github.com/KMC1911/Atmel-M90E26/blob/main/Pictures/Irms.PNG" /></td>
     </tr>
     <tr>
         <td>Bit</td><td>Name</td><td>Description</td>
